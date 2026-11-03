@@ -5,5 +5,5 @@ type: "Talk"
 permalink: #/talks/2012-03-01-talk-
 venue: "Analysis seminar of ETH Zürich"
 date: 2026-11-01
-location: "Zürich, Switzerland
+location: "Zürich, Switzerland"
 ---
